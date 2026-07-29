@@ -54,6 +54,7 @@
 <!-- - [Simple Network Scanner (Nmap Lite)](https://github.com/LuiyTheNinja/-Simple-Network-Scanner-Nmap-Lite-W-Python-) -->
 *   📈 **PocketFlow** - A custom-built personal budgeting application architecture.
 *   🛸 **Mobile Space RPG** - Tooling and development modules.
+*   [Python Projects]()
 
 ### 📝 Write-ups & Tracks
 
