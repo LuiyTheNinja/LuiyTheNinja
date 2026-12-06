@@ -21,7 +21,7 @@
 - 🎓 Currently pursuing my Bachelor's in **Cybersecurity and Information Assurance**.
 - 🛠️ Building out an enterprise-grade **home lab** for network security, virtualization, and AD infrastructure testing.
 - 💻 Actively writing automated security scripts and custom tools in **Python, Rust, and C++**.
-- I have roughly 300 lines of code running in Project Shield @ Google. 
+- I used to work on Project Shield @ Google.
 - ⚡ Fun fact: Always tweaking something, whether it's a 15U server rack or a rotary engine.
 
 ---
