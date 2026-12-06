@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm James!</h1>
 
-<h3 align="center">A dedicated Cybersecurity Student & Data Center Engineer 🛡️</h3>
+<h3 align="center">A dedicated Cybersecurity Student & Data Center Engineer. I like to break things, fix them, and then make them better. 🛡️</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/james-cooper-539261186/">
