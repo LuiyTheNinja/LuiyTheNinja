@@ -9,8 +9,8 @@
   <!-- Update the URL below when your YouTube link is ready -->
   <!-- <a href="url_to_youtube">
     <img src="https://img.shields.io/badge/youtube-FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-</p> -->
+  </a> -->
+</p>
 
 > ⚠️ **Please note my GitHub is a WIP;** Some projects are not complete, and there are placeholders for my sanity! Please check back often :D
 
@@ -21,27 +21,36 @@
 - 🎓 Currently pursuing my Bachelor's in **Cybersecurity and Information Assurance**.
 - 🛠️ Building out an enterprise-grade **home lab** for network security, virtualization, and AD infrastructure testing.
 - 💻 Actively writing automated security scripts and custom tools in **Python, Rust, and C++**.
-- I used to work on Project Shield @ Google.
+- 🛡️ Used to work on **Project Shield @ Google**.
 - ⚡ Fun fact: Always tweaking something, whether it's a 15U server rack or a rotary engine.
+
+---
+
+### 🎯 Currently Learning & Building
+
+- 🕸️ **Offensive Security & Web Exploitation:** Actively practicing web application exploitation, enumeration, and red-team methodology through hands-on labs.
+- 🔎 **OSINT & Tradecraft:** Refining open-source intelligence gathering, digital footprint auditing, and reconnaissance workflows.
+- 📚 **Certification Roadmap:** Currently studying for **CompTIA PenTest+** and **TCM Security PNPT**, with **OffSec OSCP** lined up next.
+- 🗺️ **Active Development — Frontline Suite:** Building a tactical mapping and battle-line visualization platform for **Arma 3** and **Arma Reforger** servers using Python (FastAPI) and Discord/web integrations.
 
 ---
 
 ### 📜 Certifications & Certificates
 
-*   **CompTIA Network+**
-*   **CompTIA Security+**
-*   **AWS Cloud Practitioner**
-*   📜 [Google Cyber Security Certificate](https://imgur.com/a/ccTeuxp)
-*   🥷 [Physical Red Teaming](https://imgur.com/QECL9QL)
-*   📊 [KC7 Cyber Labs Profile](https://kc7cyber.com/profile/Luiy)
-*   🎯 [TryHackMe Profile](https://tryhackme.com/p/luiytheninja1993)
-*   💻 [boot.dev Profile](https://www.boot.dev/u/ill-fatedspecial00)
+- **CompTIA Network+**
+- **CompTIA Security+**
+- **AWS Certified Cloud Practitioner**
+- 📜 [Google Cyber Security Certificate](https://imgur.com/a/ccTeuxp)
+- 🥷 [Physical Red Teaming](https://imgur.com/QECL9QL)
+- 📊 [KC7 Cyber Labs Profile](https://kc7cyber.com/profile/Luiy)
+- 🎯 [TryHackMe Profile](https://tryhackme.com/p/luiytheninja1993)
+- 💻 [boot.dev Profile](https://www.boot.dev/u/ill-fatedspecial00)
 
 ---
 
 ### 👨‍💻 Cybersecurity Projects
 
-- [Sentinel Node - A Cloud native SOC/NOC observability and threat intelligence pipeline](https://github.com/LuiyTheNinja/sentinel-node/tree/main) -- Private more now, changes coming. 
+- [Sentinel Node - A Cloud native SOC/NOC observability and threat intelligence pipeline](https://github.com/LuiyTheNinja/sentinel-node/tree/main) -- Private for now, changes coming.
 
 <!-- - [SparkForge Manufacturing Red-Team Engagement](https://github.com/LuiyTheNinja/Simulated-Red-Team-Engagement-SparkForge-Manufacturing-LLC-/blob/main/README.md) -->
 <!-- - [Building a Cloud-Hacking Lab](https://github.com/LuiyTheNinja/Cloud_Hack_Lab) -->
@@ -53,13 +62,14 @@
 ### 💻 Programming Projects
 
 <!-- - [Simple Network Scanner (Nmap Lite)](https://github.com/LuiyTheNinja/-Simple-Network-Scanner-Nmap-Lite-W-Python-) -->
-*   📈 **PocketFlow** - A custom-built personal budgeting application architecture.
-*   🛸 **Mobile Space RPG** - Tooling and development modules.
-*   [Python Projects]()
+- 🗺️ **Frontline Suite** - Dynamic tactical battle-line mapping and operational tracking for Arma 3 & Arma Reforger servers.
+- 📈 **PocketFlow** - A custom-built personal budgeting application architecture.
+- 🛸 **Mobile Space RPG** - Tooling and development modules.
+- [Python Projects]()
 
 ### 📝 Write-ups & Tracks
 
-*   [Angela Yu 100 Days of Python](https://github.com/LuiyTheNinja/Angela-Yu-Python-Boot)
+- [Angela Yu 100 Days of Python](https://github.com/LuiyTheNinja/Angela-Yu-Python-Boot)
 
 ---
 
@@ -207,10 +217,10 @@
       <br /><sub><b>Wireshark</b></sub>
     </td>
     <td align="center" width="96">
-  <a href="https://nmap.org/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" width="75" alt="Nmap"/>
-  </a>
-  <br /><sub><b>Nmap</b></sub>
+      <a href="https://nmap.org/" target="_blank" rel="noreferrer">
+        <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" width="75" alt="Nmap"/>
+      </a>
+      <br /><sub><b>Nmap</b></sub>
     </td>
     <td align="center" width="96">
       <a href="https://wazuh.com/" target="_blank" rel="noreferrer">
