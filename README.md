@@ -41,7 +41,7 @@
 
 ### 👨‍💻 Cybersecurity Projects
 
-- [Sentinel Node - A Cloud native SOC/NOC observability and threat intelligence pipeline](https://github.com/LuiyTheNinja/sentinel-node/tree/main)
+- [Sentinel Node - A Cloud native SOC/NOC observability and threat intelligence pipeline](https://github.com/LuiyTheNinja/sentinel-node/tree/main) -- Private more now, changes coming. 
 
 <!-- - [SparkForge Manufacturing Red-Team Engagement](https://github.com/LuiyTheNinja/Simulated-Red-Team-Engagement-SparkForge-Manufacturing-LLC-/blob/main/README.md) -->
 <!-- - [Building a Cloud-Hacking Lab](https://github.com/LuiyTheNinja/Cloud_Hack_Lab) -->
