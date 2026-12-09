@@ -40,6 +40,7 @@
 - **CompTIA Network+**
 - **CompTIA Security+**
 - **AWS Certified Cloud Practitioner**
+- **AWS Certified Solutions Architect - Associate** 
 - 📜 [Google Cyber Security Certificate](https://imgur.com/a/ccTeuxp)
 - 🥷 [Physical Red Teaming](https://imgur.com/QECL9QL)
 - 📊 [KC7 Cyber Labs Profile](https://kc7cyber.com/profile/Luiy)
