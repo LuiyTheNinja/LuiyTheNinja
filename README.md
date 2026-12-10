@@ -18,11 +18,11 @@
 
 ### About Me 😃
 
-- 🎓 Currently pursuing my Bachelor's in **Cybersecurity and Information Assurance**.
-- 🛠️ Building out an enterprise-grade **home lab** for network security, virtualization, and AD infrastructure testing.
-- 💻 Actively writing automated security scripts and custom tools in **Python, Rust, and C++**.
-- 🛡️ Used to work on **Project Shield @ Google**.
-- ⚡ Fun fact: Always tweaking something, whether it's a 15U server rack or a rotary engine.
+- 🎓 Pursuing my B.S. in **Cybersecurity and Information Assurance** at **WGU** while working as a **Data Center Technician (L4)** at **AWS** *(previously **Project Shield @ Google** & **Dell/PGTEK** infrastructure)*.
+- 🛡️ Operating a zero-trust, segmented **hybrid security & infrastructure lab** spanning **Proxmox VE**, **Cisco** routing/switching, **Tailscale** mesh networking, `DOCKER-USER` micro-segmentation, out-of-band **Parrot OS** telemetry, and isolated **Docker** attack/defense ranges (`Aegis-Seg` & `Sentinel-Node`).
+- 💻 Writing automated security tooling, attack-path validation, and systems software in **Python, Rust, C++20, Bash, and Terraform** (`Aegis-Strike`).
+- 📜 Certified in **AWS Cloud Practitioner**, **CompTIA Security+**, **CompTIA Network+**, and **ISC2 CC**.
+- ⚡ Fun fact: Always tuning something—whether it's a 15U server rack, a container firewall chain, or a **Mazda RX-8** rotary engine.
 
 ---
 
